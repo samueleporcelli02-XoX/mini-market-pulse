@@ -44,3 +44,6 @@ An interactive Power BI dashboard was created to explore revenue by product, rev
 
 ## Objective
 To demonstrate a complete data analysis workflow, from raw data preparation to business reporting and interactive visualization.
+## Dashboard Preview
+
+![Mini Market Pulse Dashboard](powerbi/dashboard.png)
